@@ -1,0 +1,46 @@
+{
+  "categories": [
+    "Furniture",
+    "Office Supplies",
+    "Technology"
+  ],
+  "sub_categories": [
+    "Accessories",
+    "Appliances",
+    "Art",
+    "Binders",
+    "Bookcases",
+    "Chairs",
+    "Copiers",
+    "Envelopes",
+    "Fasteners",
+    "Furnishings",
+    "Labels",
+    "Machines",
+    "Paper",
+    "Phones",
+    "Storage",
+    "Supplies",
+    "Tables"
+  ],
+  "regions": [
+    "Central",
+    "East",
+    "South",
+    "West"
+  ],
+  "segments": [
+    "Consumer",
+    "Corporate",
+    "Home Office"
+  ],
+  "year_min": 2015,
+  "year_max": 2018,
+  "total_sales": 2261536.78,
+  "avg_sales": 230.77,
+  "model_metrics": {
+    "MAE": 215.09,
+    "RMSE": 785.2,
+    "R2": 0.0776
+  }
+}
